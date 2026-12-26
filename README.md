@@ -47,3 +47,5 @@ One of the greatest problems faced today in the world. Finance Tracker aims to m
 Making it easy to track your spendings, invest wisely and plan accordingly- all at kne place.
 
 **Track smarter. Spend wisely. Save consistently.**
+
+As a college student money is very important and spending it wisely is a good habit to build.
